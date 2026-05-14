@@ -8,4 +8,5 @@ An updated list of pages that are sourced from outside this repo:
 - CHAOSScon: https://github.com/chaoss/website/tree/main/CHAOSScon
 - code of conduct: https://github.com/chaoss/.github/
 - governance: https://github.com/chaoss/community/tree/main/governance
+- software: https://github.com/chaoss/website/blob/main/Software/software.md (and probably others)
 
