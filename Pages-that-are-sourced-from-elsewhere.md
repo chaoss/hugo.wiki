@@ -1,5 +1,7 @@
-An updated list of pages that are sourced from outside this repo:
+the original, possibly out of date spreadsheet: https://docs.google.com/spreadsheets/d/1w0hGLNW7pKerQaAR62PhhiHLrM_4lzi233RaLRsB_8Y/edit?usp=sharing
 
+
+An updated list of pages that are sourced from outside this repo:
 
 
 - Practitioner guides: https://github.com/chaoss/wg-data-science/blob/main/practitioner-guides/
