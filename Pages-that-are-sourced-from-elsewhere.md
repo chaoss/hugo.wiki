@@ -9,4 +9,5 @@ An updated list of pages that are sourced from outside this repo:
 - code of conduct: https://github.com/chaoss/.github/
 - governance: https://github.com/chaoss/community/tree/main/governance
 - software: https://github.com/chaoss/website/blob/main/Software/software.md (and probably others)
+- the metrics docs are all in the individual repos where the metrics were developed (EB)
 
